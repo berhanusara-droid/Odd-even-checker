@@ -1,0 +1,39 @@
+>>> 
+Warning (from warnings module):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 10
+    10 is even
+SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+>>> 
+Warning (from warnings module):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 11
+    11 is odd
+SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+>>> 
+Warning (from warnings module):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 12
+    12 is even
+SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+>>> 
+Warning (from warnings module):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 13
+    13 is odd
+SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+>>> 
+Warning (from warnings module):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 14
+    14 is even
+SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+>>> 
+Warning (from warnings module):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 15
+    15 is odd
+SyntaxWarning: "is" with 'int' literal. Did you mean "=="?
+>>> 
+===== RESTART: C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py ====
+Traceback (most recent call last):
+  File "C:/Users/dell/AppData/Local/Programs/Python/Python314/odd.py", line 1, in <module>
+    1 is odd
+NameError: name 'odd' is not defined. Did you mean: 'ord'?
+[DEBUG ON]
+[DEBUG OFF]
+
